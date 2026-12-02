@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animation Effects</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+            animation: slide 2s ease-in-out;
+        }
+
+        /* Keyframe Animation */
+        @keyframes slide {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            margin: 50px auto;
+            border: 2px solid blue;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        /* Transform and Transition */
+        .card:hover {
+            transform: scale(1.1) rotate(2deg);
+        }
+
+        img {
+            width: 150px;
+            height: 120px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: rotate(10deg) scale(1.1);
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            transition: background-color 0.5s;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+            transform: translateY(-5px);
+        }
+
+        /* Continuous Animation */
+        .circle {
+            width: 50px;
+            height: 50px;
+            background-color: red;
+            border-radius: 50%;
+            margin: 20px auto;
+            animation: move 2s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-50px);
+            }
+
+            to {
+                transform: translateX(50px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Animation Website</h1>
+
+    <div class="card">
+
+        <img src="product.jpg" alt="Product Image">
+
+        <h2>Smart Product</h2>
+
+        <p>Explore our latest product.</p>
+
+        <button>Buy Now</button>
+
+    </div>
+
+    <div class="circle"></div>
+
+</body>
+</html>

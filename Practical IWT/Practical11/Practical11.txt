@@ -1,0 +1,13 @@
+Aim:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Theory:
+1. CSS (Cascading Style Sheets) is used to style HTML webpages by controlling their appearance, layout, colors, fonts, and spacing.
+2. CSS can be applied in three ways: Inline CSS, Internal CSS, and External CSS.
+3. Inline CSS is written directly inside an HTML element using the style attribute, while Internal CSS is written inside the <style> tag in the <head> section.
+4. External CSS is written in a separate .css file and connected to the HTML document using the <link> tag.
+5. CSS selectors such as element selectors, class selectors, ID selectors, and universal selectors are used to target specific HTML elements for styling.
+6. CSS colors can be applied using color names, HEX codes, RGB, and other color formats to improve the appearance of a webpage.
+7. CSS units such as px, %, em, and rem are used to define sizes, spacing, and dimensions.
+8. Typography and text styling properties like font-family, font-size, font-weight, text-align, text-decoration, and line-height help improve the readability and presentation of content.
+9. Using different CSS methods and properties helps create attractive, consistent, and well-designed webpages.

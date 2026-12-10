@@ -1,0 +1,23 @@
+aim:
+Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+Theory:
+
+GitHub Pages is a free hosting service provided by GitHub that allows developers to publish static websites directly from a GitHub repository.
+
+A GitHub repository is created to store website files such as HTML, CSS, JavaScript, images, and other required resources.
+
+The repository is configured by selecting the appropriate branch (usually main) and the root folder as the source for deployment in GitHub Pages settings.
+
+The main webpage is generally named index.html, which acts as the default homepage of the website.
+
+Website files are uploaded to the repository using the GitHub interface or Git commands such as git add, git commit, and git push.
+
+After configuring GitHub Pages, GitHub automatically builds and publishes the website and provides a live URL to access it.
+
+The deployed website is tested to check whether all pages, images, hyperlinks, CSS styles, and other resources are working correctly.
+
+GitHub Pages supports static websites built using HTML, CSS, and JavaScript, but does not directly support server-side programming.
+
+It provides an easy, free, and reliable way to host and share static websites online.
+

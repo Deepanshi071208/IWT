@@ -1,0 +1,23 @@
+aim:
+
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Theory:
+
+Bootstrap is a front-end CSS framework used to develop responsive, attractive, and user-friendly web interfaces with ready-made components.
+
+The Bootstrap Navbar component is used to create a navigation menu that provides links to different sections of the student portal, such as Home, Courses, Attendance, Results, and Profile.
+
+Responsive navigation allows the navbar to automatically adjust to different screen sizes using features like the navbar toggler and collapse classes.
+
+Bootstrap forms are used to collect student information, login details, search queries, and feedback through input fields, labels, and dropdowns.
+
+Bootstrap buttons are used to perform actions such as Login, Submit, Register, and View Results. Different button styles can be applied using predefined classes.
+
+Bootstrap cards are used to display organized information such as student details, course information, attendance records, and notifications.
+
+The Bootstrap Grid System uses containers, rows, and columns to arrange webpage components in a responsive layout.
+
+Bootstrap utility classes for spacing, colors, alignment, and typography help improve the appearance and consistency of the interface.
+
+These components make the student portal responsive, interactive, well-organized, and easy to navigate across mobile phones, tablets, and desktops.

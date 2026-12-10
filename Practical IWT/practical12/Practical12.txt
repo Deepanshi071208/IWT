@@ -1,0 +1,19 @@
+Aim:
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+Theory:
+
+CSS selectors are used to target specific HTML elements and apply styling to them on a webpage.
+
+Element selectors target HTML tags directly, while class selectors use the . symbol to style elements with a particular class name.
+
+ID selectors use the # symbol to apply unique styling to an element with a specific ID.
+
+Attribute selectors target elements based on their attributes, such as type, href, or class.
+
+Combined selectors are used to target elements based on multiple conditions, such as a particular element inside a class or another element.
+
+CSS specificity determines which style is applied when multiple CSS rules target the same element. Generally, ID selectors have higher specificity than class and element selectors.
+
+CSS inheritance allows certain properties, such as color and font-family, to pass from parent elements to their child elements.
+
+These selectors and concepts help developers apply accurate styling, maintain consistency, and manage the appearance of a student profile webpage effectively

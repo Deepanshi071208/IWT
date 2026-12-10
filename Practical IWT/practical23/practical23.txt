@@ -1,0 +1,23 @@
+aim;
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Theory:
+
+Website maintenance is the process of regularly updating, checking, and improving a deployed website to ensure that it works properly and provides a good user experience.
+
+Updating webpage content involves modifying text, images, links, and other website elements to keep the information accurate and up to date.
+
+Broken links are identified by checking hyperlinks and verifying their URLs. Incorrect or unavailable links are replaced with valid links.
+
+HTML validation is performed using the W3C Markup Validation Service to identify and correct errors in HTML structure and syntax.
+
+CSS validation is used to detect invalid properties, incorrect values, and styling errors to ensure proper webpage appearance.
+
+Accessibility testing ensures that the website can be used by a wider range of users through meaningful labels, alternative text, keyboard navigation, and proper heading structure.
+
+Responsive testing is performed on different screen sizes, such as mobile phones, tablets, and desktops, to ensure that the layout adjusts properly.
+
+Browser Developer Tools are used to inspect layout issues, test responsiveness, and identify errors during maintenance.
+
+Regular website maintenance improves website performance, accessibility, reliability, responsiveness, and overall user experience.
+

@@ -1,0 +1,11 @@
+Aim:
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Theory:
+HTML5 provides multimedia elements that allow developers to add images, audio, and videos to web pages.
+The <img> tag is used to display images on a webpage. Attributes like src and alt specify the image location and alternative text.
+The <audio> tag is used to embed audio files. Attributes like controls, autoplay, and loop manage audio playback.
+The <video> tag is used to display video content on a webpage. It supports attributes such as controls, width, height, and poster.
+The <source> element is used inside audio and video tags to specify media file formats and sources.
+HTML5 supports multimedia formats such as MP3, MP4, and WebM, making media integration easier without external plugins.
+These elements help create an interactive and attractive college event webpage by displaying event images, playing audio, and showing event videos.

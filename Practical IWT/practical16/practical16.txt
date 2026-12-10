@@ -1,0 +1,20 @@
+Aim:
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and after to insert decorative or functional content without modifying HTML.
+
+Theory:
+
+CSS pseudo-classes and pseudo-elements are used to style HTML elements based on their state or specific parts without changing the HTML structure.
+
+Pseudo-classes are used to define the special state of an element. They are written using a single colon (:).
+
+Common pseudo-classes include :hover, :focus, :active, :first-child, and :nth-child().
+
+The :hover pseudo-class applies styles when the user moves the mouse over an element, while :focus highlights an element when it receives focus.
+
+Pseudo-elements are used to style specific parts of an element or insert additional content. They are written using a double colon (::).
+
+The ::before pseudo-element inserts content before an element's actual content, while ::after inserts content after it using the CSS content property.
+
+Other pseudo-elements like ::first-letter and ::first-line are used to style the first letter and first line of text.
+
+These features help create interactive, attractive, and decorative webpage designs without adding extra HTML elements.

@@ -1,0 +1,7 @@
+Aim:
+To understand Client-Server Architecture and observe HTTP requests and responses using Browser Developer Tools.
+
+Details:
+Client-Server Architecture is a model in which a client (browser) requests information from a server, and the server processes the request and sends a response. 
+HTTP is the protocol used for communication between them. 
+Using Browser Developer Tools (Network tab), we can observe HTTP requests and responses, including request methods, status codes, headers, and transferred data.

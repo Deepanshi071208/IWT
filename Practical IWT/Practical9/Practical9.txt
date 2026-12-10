@@ -1,0 +1,13 @@
+Aim:
+Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages.
+Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+Theory:
+1. A college/student portal is a web-based platform that allows students to access important academic information and college-related services in one place.
+2. HTML5 elements like <header>, <nav>, <main>, <section>, and <footer> are used to create a well-organized webpage structure.
+3. A navigation menu helps users easily move between different sections, such as Home, Courses, Attendance, Results, and Contact.
+4. Buttons are used to perform actions like Login, Submit, Register, and View Results.
+5. HTML forms are used to collect student information, login details, queries, and feedback.
+6. Feedback messages provide information about successful actions, errors, or incomplete form submissions.
+7. Basic UI/UX principles include simple navigation, consistent design, readable fonts, proper spacing, clear labels, and user-friendly layouts.
+8. Applying these principles makes the student portal attractive, accessible, interactive, and easy to use.

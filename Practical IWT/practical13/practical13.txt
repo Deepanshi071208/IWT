@@ -1,0 +1,19 @@
+Aim:
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Theory:
+The CSS Box Model describes how every HTML element is displayed as a rectangular box consisting of content, padding, border, and margin.
+
+Margin is the space outside an element's border, while padding is the space between the content and the border.
+
+Border is used to create an outline around an element, and background properties are used to apply colors or images.
+
+The width and height properties define the dimensions of an element and control its size on the webpage.
+
+The box-sizing property determines how the total width and height of an element are calculated.
+
+The content-box value includes only the content in the specified width and height, whereas border-box includes content, padding, and border.
+
+CSS properties like border-radius, box-shadow, and background-color can be used to make product or service cards more attractive.
+
+These properties help create properly spaced, structured, and visually appealing product or service card layouts.

@@ -1,0 +1,7 @@
+Aim:
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Details:
+HTML5 is used to create and structure web pages. 
+It provides a standard document structure using tags like html, head, and body. Headings, paragraphs, and text formatting tags are used to display content, while comments help add notes in the code. 
+Hyperlinks are created using the anchor (a) tag to connect different web pages or websites.

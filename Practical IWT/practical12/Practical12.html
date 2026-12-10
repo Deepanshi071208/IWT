@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            color: black;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            margin: 30px;
+            border: 2px solid blue;
+        }
+
+        /* ID Selector */
+        #name {
+            color: blue;
+            text-align: center;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            border: 2px solid green;
+            padding: 8px;
+        }
+
+        /* Combined Selector */
+        .profile p {
+            font-size: 18px;
+            color: green;
+        }
+
+        /* Specificity */
+        p {
+            color: red;
+        }
+
+        /* Inheritance */
+        .profile {
+            font-family: Georgia;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="profile">
+
+        <h1 id="name">Student Profile</h1>
+
+        <h2>Personal Details</h2>
+
+        <p>Name: Deepanshi</p>
+
+        <p>Course: B.Tech CSE</p>
+
+        <p>Semester: First</p>
+
+        <p>College: Chitkara University</p>
+
+        <h2>Contact Details</h2>
+
+        <input type="email"
+        placeholder="Enter your email">
+
+        <br><br>
+
+        <button>Submit</button>
+
+    </div>
+
+</body>
+</html>

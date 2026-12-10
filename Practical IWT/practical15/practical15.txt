@@ -1,0 +1,20 @@
+Aim:
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Theory:
+
+Responsive Web Design is an approach used to create webpages that automatically adjust their layout and appearance according to different screen sizes and devices.
+
+The viewport meta tag (width=device-width, initial-scale=1.0) is used to ensure that the webpage displays properly on mobile phones, tablets, and desktops.
+
+CSS viewport units such as vw, vh, and vmin are used to define element sizes relative to the browser's viewport.
+
+Relative units such as %, em, and rem help create flexible layouts that adjust according to the screen size or parent element.
+
+Breakpoints are specific screen widths at which the webpage layout changes to provide a better viewing experience.
+
+Media queries (@media) are used to apply different CSS styles based on screen width, height, or device characteristics.
+
+Properties like max-width, min-width, and flexible layouts help prevent content from overflowing on smaller screens.
+
+These techniques make the news portal responsive, flexible, and easy to access across mobile phones, tablets, laptops, and desktop computers.

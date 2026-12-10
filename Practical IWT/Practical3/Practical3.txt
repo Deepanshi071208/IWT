@@ -1,0 +1,9 @@
+Aim:
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Details:
+Semantic HTML5 elements are used to provide a meaningful structure to web pages. 
+The <header> element defines the top section of a webpage, while <nav> is used to create navigation links. 
+The <section> element groups related content, and <article> represents independent content. 
+The <aside> element contains additional information, such as sidebars, and <footer> defines the bottom section of the webpage. 
+These elements make webpages well-organized, improve readability, enhance accessibility, and help search engines understand the content better.

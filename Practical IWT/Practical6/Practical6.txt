@@ -1,0 +1,21 @@
+Aim:
+A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Theory:
+
+HTML5 forms are used to collect information from users through a webpage, such as student details, contact information, and registration data.
+
+The <form> tag is used to create a form, while the <input> tag provides different types of input fields.
+
+Text fields are used to enter information like name and email, whereas password fields are used to enter passwords securely.
+
+Radio buttons allow users to select only one option from a group, while checkboxes allow them to select multiple options.
+
+Dropdown lists are created using the <select> and <option> tags to provide a list of choices.
+
+The <textarea> tag is used to enter longer information, such as an address or feedback.
+
+Buttons like Submit and Reset are used to submit form data or clear the entered information.
+
+These HTML5 form elements help create an organized, interactive, and user-friendly student registration portal.
+

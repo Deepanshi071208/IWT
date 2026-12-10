@@ -1,0 +1,24 @@
+Aim:
+
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Theory:
+
+Cross-browser testing is the process of checking a webpage on different browsers such as Google Chrome, Mozilla Firefox, Microsoft Edge, and Safari to ensure consistent performance and appearance.
+
+Responsive testing is performed on different screen sizes, including mobile phones, tablets, and desktops, to verify that the webpage adjusts properly to each device.
+
+Compatibility issues such as incorrect alignment, broken images, font differences, and layout problems are identified and corrected using Browser Developer Tools.
+
+Image optimization involves reducing image file sizes without significantly affecting quality. Modern formats like WebP help improve loading speed.
+
+CSS optimization includes removing unused styles, reducing unnecessary code, and using external stylesheets efficiently to improve webpage performance.
+
+Media resources such as audio and video files can be optimized by using suitable formats, compression, and lazy loading wherever appropriate.
+
+Browser caching and minification of HTML, CSS, and JavaScript files help reduce loading time and improve website performance.
+
+After optimization, the webpage is tested again to ensure faster loading, proper responsiveness, and consistent functionality across different browsers and devices.
+
+These testing and optimization techniques help create a reliable, efficient, and user-friendly college event webpage.
+

@@ -1,0 +1,12 @@
+Aim:
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Theory:
+1. HTML5 provides various features to create well-structured and search-engine-friendly webpages.
+2. Meta tags are added inside the <head> section to provide information about the webpage, such as character encoding, viewport settings, description, and keywords.
+3. The <title> tag defines the title of the webpage, which appears on the browser tab and helps search engines understand the page content.
+4. A favicon is a small icon displayed on the browser tab. It is added using the <link> tag with the rel="icon" attribute.
+5. Semantic HTML elements like <header>, <nav>, <main>, <section>, and <footer> are used to organize webpage content properly.
+6. Headings (<h1> to <h6>) are used to create a proper content hierarchy and improve readability.
+7. Basic SEO (Search Engine Optimization) practices include using relevant keywords, meaningful page titles, proper meta descriptions, descriptive headings, and meaningful links.
+8. These features help create a professional college course webpage that is accessible, informative, well-organized, and easier for search engines to understand.

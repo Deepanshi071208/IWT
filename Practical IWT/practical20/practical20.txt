@@ -1,0 +1,23 @@
+Aim:
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors.
+Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Theory:
+
+Browser Developer Tools are built-in browser features used to inspect, debug, test, and troubleshoot HTML, CSS, and JavaScript code.
+
+The Elements Panel is used to inspect the HTML structure and CSS styles of a webpage and identify incorrect elements or styling issues.
+
+The Console Panel helps identify errors and warnings that may affect webpage functionality.
+
+The Network Panel is used to check whether links, images, CSS files, and other resources are loading correctly.
+
+CSS alignment issues can be corrected by modifying properties such as margin, padding, display, position, width, and height.
+
+Broken hyperlinks can be identified by checking the href attribute and correcting incorrect or missing URLs.
+
+HTML validation is performed using tools like the W3C Markup Validation Service to identify errors in HTML structure and syntax.
+
+CSS validation is performed using the W3C CSS Validation Service to detect invalid properties, incorrect values, and syntax errors.
+
+After correcting the errors, the webpage is tested again to ensure that all elements are properly aligned, links work correctly, and the website functions as expected.

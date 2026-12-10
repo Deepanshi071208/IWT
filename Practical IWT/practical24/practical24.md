@@ -22,3 +22,17 @@ Accessibility features such as semantic HTML, alternative text, meaningful label
 GitHub Pages is used to deploy and host the completed static website online by creating a repository and uploading the required project files.
 
 This mini project combines HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques to develop a complete, responsive, and user-friendly website.
+
+
+<img width="1920" height="1080" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/7ea1e266-3837-49b5-96e1-45c30f600849" />
+
+
+
+
+
+
+
+
+
+
+
